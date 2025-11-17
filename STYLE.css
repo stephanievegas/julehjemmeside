@@ -1,0 +1,48 @@
+
+.lister{
+    display: flex;
+    flex-direction: row;
+    margin: 50px;
+    background-color: pink;
+}
+
+.dog{
+    padding: 3%;
+}
+
+.overskrift{
+    color: brown;
+    font-size: 70px;
+}
+
+
+.lalala{
+    display: flex;
+    flex-direction: row;
+    font-size: 30px;
+    margin: 50px;
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
